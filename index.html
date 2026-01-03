@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tech Night Event</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <header class="bg-indigo-900 text-white sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                <img src="logo.png" alt="Logo Tech Night" class="h-12 w-12 rounded-full bg-white">
+                <div>
+                    <h1 class="text-2xl font-bold tracking-tight">DIGITAL TECH NIGHT</h1>
+                    <p class="text-xs text-indigo-300 italic">L'avenir du numérique, aujourd'hui.</p>
+                </div>
+            </div>
+            <ul class="flex space-x-6 font-medium">
+                <li><a href="#propos" class="hover:text-indigo-300 transition">À propos</a></li>
+                <li><a href="#programme" class="hover:text-indigo-300 transition">Programme</a></li>
+                <li><a href="#speakers" class="hover:text-indigo-300 transition">Speakers</a></li>
+                <li><a href="#galerie" class="hover:text-indigo-300 transition">Galerie</a></li>
+                <li><a href="#contact" class="bg-indigo-500 px-4 py-2 rounded-lg hover:bg-indigo-400 transition">S'inscrire</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="bg-indigo-800 text-white py-20 text-center px-4">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Innover. Connecter. Transformer.</h2>
+        <p class="text-xl max-w-2xl mx-auto opacity-90">Rejoignez-nous pour une nuit d'immersion totale dans les dernières tendances technologiques.</p>
+    </section>
+
+    <main class="container mx-auto px-6 py-12 space-y-24">
+
+        <section id="propos" class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h3 class="text-3xl font-bold text-indigo-900 mb-6 border-l-4 border-indigo-500 pl-4">À Propos de l'événement</h3>
+                <p class="text-lg leading-relaxed mb-4">
+                    Le <strong>Digital Tech Night Event</strong> est le rendez-vous incontournable des passionnés de technologie, des développeurs et des entrepreneurs visionnaires. 
+                </p>
+                <p class="text-lg leading-relaxed italic text-gray-600">
+                    Objectif : Partager les connaissances sur l'IA et la gestion de base de données dans une ambiance conviviale et dynamique.
+                </p>
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-2xl">
+                <img src="./event.png" alt="Ambiance événement" class="w-full h-64 object-cover">
+            </div>
+        </section>
+
+        <section id="programme">
+            <h3 class="text-3xl font-bold text-center text-indigo-900 mb-10">Programme de la Soirée</h3>
+            <div class="overflow-x-auto shadow-xl rounded-lg">
+                <table class="w-full text-left bg-white border-collapse">
+                    <thead>
+                        <tr class="bg-indigo-600 text-white">
+                            <th class="p-4 border">Heure</th>
+                            <th class="p-4 border">Activité</th>
+                            <th class="p-4 border">Intervenant</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="hover:bg-indigo-50 transition">
+                            <td class="p-4 border font-bold">18:00 - 19:00</td>
+                            <td class="p-4 border">Accueil & Networking</td>
+                            <td class="p-4 border text-gray-500">Équipe d'organisation</td>
+                        </tr>
+                        <tr class="bg-gray-50 hover:bg-indigo-50 transition">
+                            <td class="p-4 border font-bold">19:00 - 20:30</td>
+                            <td class="p-4 border">Conférence : L'IA au service du Web</td>
+                            <td class="p-4 border text-indigo-700 font-medium">Jean Dupont</td>
+                        </tr>
+                        <tr class="hover:bg-indigo-50 transition">
+                            <td class="p-4 border font-bold">20:30 - 22:00</td>
+                            <td class="p-4 border">Atelier : Sécuriser ses données</td>
+                            <td class="p-4 border text-indigo-700 font-medium">Marie Curie</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="speakers" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+            <h3 class="text-3xl font-bold text-indigo-900 mb-8">Nos Intervenants</h3>
+            <ol class="space-y-4 list-decimal list-inside text-lg">
+                <li class="p-3 bg-gray-50 rounded hover:shadow-md transition">
+                    <span class="font-bold text-indigo-600">Chretien Dior</span> - Expert en Vibe coding
+                </li>
+                <li class="p-3 bg-gray-50 rounded hover:shadow-md transition">
+                    <span class="font-bold text-indigo-600">Audry Blaise</span> - Consultant en Data structure
+                </li>
+                <li class="p-3 bg-gray-50 rounded hover:shadow-md transition">
+                    <span class="font-bold text-indigo-600">Kenny Menahem</span> - C.E.O chez Tech Solutions
+                </li>
+            </ol>
+        </section>
+
+        <section id="galerie">
+            <h3 class="text-3xl font-bold text-center text-indigo-900 mb-10">Galerie Photos</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <img src="./conference.jpg" alt="Conférence" class="rounded-lg shadow-md hover:scale-105 transition duration-300">
+                <img src="./workshop.png" alt="Workshop" class="rounded-lg shadow-md hover:scale-105 transition duration-300">
+                <img src="./hacker.jpg" alt="Réseautage" class="rounded-lg shadow-md hover:scale-105 transition duration-300">
+            </div>
+        </section>
+
+        <section id="contact" class="bg-indigo-900 text-white rounded-3xl p-10 text-center">
+            <h3 class="text-3xl font-bold mb-6">Prêt à nous rejoindre ?</h3>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-10 text-lg">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-envelope text-indigo-300"></i>
+                    <span>admin@gmail.com</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-phone text-indigo-300"></i>
+                    <span>+257 67 53 00 00 </span>
+                </div>
+            </div>
+            <a href="#" target="_blank" class="inline-block bg-white text-indigo-900 font-bold px-8 py-4 rounded-full text-xl hover:bg-indigo-100 transition shadow-xl">
+                S'inscrire maintenant
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 mt-20">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-4">© 2026 Digital Tech Night - Tous droits réservés.</p>
+            <div class="flex justify-center space-x-6 text-sm">
+                <a href="#" class="hover:text-white transition">Mentions Légales</a>
+                <a href="#" class="hover:text-white transition">Politique de Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
